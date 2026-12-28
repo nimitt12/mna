@@ -100,9 +100,9 @@ const blocks = {
         : '<div><dt>Phone, email and office</dt><dd>These will be listed here soon.</dd></div>',
     serviceOptions: [...services.map((s) => s.name), 'Something else'].map((name) => `<option>${esc(name)}</option>`).join(''),
     formActions: [
-        site.whatsapp && `<button type="submit" class="btn btn--bahi" data-via="whatsapp" data-to="${digits(site.whatsapp)}">Send on WhatsApp</button>`,
-        site.email && `<button type="submit" class="btn ${site.whatsapp ? 'btn--ink-line' : 'btn--bahi'}" data-via="email" data-to="${esc(site.email)}">Send by email</button>`,
-        !reachable && '<button type="submit" class="btn btn--bahi" data-via="copy">Copy my message</button>'
+        site.whatsapp && `<button type="submit" class="btn btn--blue" data-via="whatsapp" data-to="${digits(site.whatsapp)}">Send on WhatsApp</button>`,
+        site.email && `<button type="submit" class="btn ${site.whatsapp ? 'btn--ink-line' : 'btn--blue'}" data-via="email" data-to="${esc(site.email)}">Send by email</button>`,
+        !reachable && '<button type="submit" class="btn btn--blue" data-via="copy">Copy my message</button>'
     ].filter(Boolean).join(''),
     formNote: reachable
         ? 'Opens your own app with the message filled in. This website does not store it.'
@@ -211,7 +211,7 @@ const wrap = (page, body) => `    <main id="main" class="page">\n${hero(page)}\n
 
 const cta = `        <section class="ask"><div class="container">
             <p>Got a notice, a due date or a question?</p>
-            <a href="/contact/" class="btn btn--bahi">Talk to us</a>
+            <a href="/contact/" class="btn btn--blue">Talk to us</a>
         </div></section>`;
 
 // Home
@@ -329,7 +329,7 @@ for (const [slug, crumb, lede] of [
 // 404
 const missing = { path: '/404/', file: '404.html', noindex: true, title: `Page not found | ${site.name}`, description: 'This page does not exist.', heading: 'No entry on this page', lede: 'The address may be mistyped, or the page may have moved.' };
 write(missing, wrap(missing, `        <section class="section"><div class="container lost">
-            <a href="/" class="btn btn--bahi">Go to the homepage</a>
+            <a href="/" class="btn btn--blue">Go to the homepage</a>
             <a href="/services/" class="btn btn--ink-line">See services</a>
         </div></section>`));
 
@@ -343,7 +343,7 @@ ${built.map((path) => `    <url><loc>${ORIGIN}${path}</loc><lastmod>${TODAY}</la
 writeFileSync(`${PUBLIC}robots.txt`, `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\n`);
 writeFileSync(`${PUBLIC}site.webmanifest`, `${JSON.stringify({
     name: site.name, short_name: 'MNA', description: site.description, start_url: '/', display: 'standalone',
-    background_color: '#f1f5ef', theme_color: '#a3182a',
+    background_color: '#f4f9ff', theme_color: '#1e90ff',
     icons: [192, 512].map((n) => ({ src: `/img/icon-${n}.png`, sizes: `${n}x${n}`, type: 'image/png' }))
 }, null, 4)}\n`);
 writeFileSync(`${PUBLIC}llms.txt`, `# ${site.name}

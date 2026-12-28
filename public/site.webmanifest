@@ -4,8 +4,8 @@
     "description": "MNA Consultancy is a law firm in India that handles income tax, GST, audits, company registration, ROC filings, accounting and legal paperwork.",
     "start_url": "/",
     "display": "standalone",
-    "background_color": "#f1f5ef",
-    "theme_color": "#a3182a",
+    "background_color": "#f4f9ff",
+    "theme_color": "#1e90ff",
     "icons": [
         {
             "src": "/img/icon-192.png",

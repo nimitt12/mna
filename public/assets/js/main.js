@@ -306,9 +306,9 @@
         const TAU = Math.PI * 2;
         const dpr = Math.min(window.devicePixelRatio || 1, 2);
         const bands = [
-            { r: 0.82, amp: 0.15, petals: 12, swell: 6, lines: 14, speed: 0.10, color: 'rgba(163, 24, 42, 0.6)' },
-            { r: 0.66, amp: 0.11, petals: 18, swell: 9, lines: 12, speed: -0.14, color: 'rgba(44, 60, 156, 0.6)' },
-            { r: 0.53, amp: 0.055, petals: 24, swell: 12, lines: 8, speed: 0.2, color: 'rgba(201, 132, 0, 0.8)' }
+            { r: 0.82, amp: 0.15, petals: 12, swell: 6, lines: 14, speed: 0.10, color: 'rgba(30, 144, 255, 0.65)' },
+            { r: 0.66, amp: 0.11, petals: 18, swell: 9, lines: 12, speed: -0.14, color: 'rgba(9, 74, 148, 0.5)' },
+            { r: 0.53, amp: 0.055, petals: 24, swell: 12, lines: 8, speed: 0.2, color: 'rgba(130, 202, 255, 0.95)' }
         ];
         const pointer = { x: 0, y: 0, pull: 0, target: 0 };
         let w = 0;
@@ -325,7 +325,7 @@
             ctx.lineWidth = 0.8;
 
             // Wavy security lines behind the rosette
-            ctx.strokeStyle = 'rgba(163, 24, 42, 0.17)';
+            ctx.strokeStyle = 'rgba(30, 144, 255, 0.22)';
             ctx.beginPath();
             for (let y = 6; y < h * grown; y += 6) {
                 for (let x = 0; x <= w; x += 8) {
@@ -336,7 +336,7 @@
             }
             ctx.stroke();
 
-            ctx.fillStyle = '#fcfdfb';
+            ctx.fillStyle = '#ffffff';
             ctx.beginPath();
             ctx.arc(cx, cy, R * 0.97 * grown, 0, TAU);
             ctx.fill();
