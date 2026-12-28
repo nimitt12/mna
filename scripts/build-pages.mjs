@@ -100,9 +100,9 @@ const blocks = {
         : '<div><dt>Phone, email and office</dt><dd>These will be listed here soon.</dd></div>',
     serviceOptions: [...services.map((s) => s.name), 'Something else'].map((name) => `<option>${esc(name)}</option>`).join(''),
     formActions: [
-        site.whatsapp && `<button type="submit" class="btn btn--blue" data-via="whatsapp" data-to="${digits(site.whatsapp)}">Send on WhatsApp</button>`,
-        site.email && `<button type="submit" class="btn ${site.whatsapp ? 'btn--ink-line' : 'btn--blue'}" data-via="email" data-to="${esc(site.email)}">Send by email</button>`,
-        !reachable && '<button type="submit" class="btn btn--blue" data-via="copy">Copy my message</button>'
+        site.whatsapp && `<button type="submit" class="btn btn--green" data-via="whatsapp" data-to="${digits(site.whatsapp)}">Send on WhatsApp</button>`,
+        site.email && `<button type="submit" class="btn ${site.whatsapp ? 'btn--ink-line' : 'btn--green'}" data-via="email" data-to="${esc(site.email)}">Send by email</button>`,
+        !reachable && '<button type="submit" class="btn btn--green" data-via="copy">Copy my message</button>'
     ].filter(Boolean).join(''),
     formNote: reachable
         ? 'Opens your own app with the message filled in. This website does not store it.'
@@ -126,6 +126,7 @@ const firm = {
     '@type': ['LegalService', 'AccountingService'],
     '@id': ORG,
     name: site.name,
+    ...(site.alternateName && { alternateName: site.alternateName }),
     url: `${ORIGIN}/`,
     description: site.description,
     logo: `${ORIGIN}/img/icon-512.png`,
@@ -184,6 +185,7 @@ function write(page, main) {
             + socials.map(([name, href]) => `<li><a href="${esc(href)}" target="_blank" rel="me noopener">${esc(name)}</a></li>`).join('')
             + link('/contact/', 'Send a message'),
         deadlines: deadlineData,
+        navClass: page.path === '/' ? '' : ' nav--on-navy',
         main
     });
     const file = page.file || `${page.path.slice(1)}index.html`;
@@ -211,7 +213,7 @@ const wrap = (page, body) => `    <main id="main" class="page">\n${hero(page)}\n
 
 const cta = `        <section class="ask"><div class="container">
             <p>Got a notice, a due date or a question?</p>
-            <a href="/contact/" class="btn btn--blue">Talk to us</a>
+            <a href="/contact/" class="btn btn--green">Talk to us</a>
         </div></section>`;
 
 // Home
@@ -224,13 +226,13 @@ write({
 
 // One page per homepage section, so search engines can index them separately
 const sectionPages = [
-    { slug: 'services', crumb: 'Services', type: 'CollectionPage', title: 'Services: tax, GST, audit, registration and legal', description: 'Income tax, GST, audit, company registration, ROC compliance, accounting, payroll, contracts and business advisory from MNA Consultancy.', heading: 'Services', lede: 'Each page lists what the work includes, the papers to keep ready and the dates that apply.' },
+    { slug: 'services', crumb: 'Services', type: 'CollectionPage', title: 'Services: tax, GST, audit, registration and legal', description: `Income tax, GST, audit, company registration, ROC compliance, accounting, payroll, contracts and business advisory from ${site.name}.`, heading: 'Services', lede: 'Each page lists what the work includes, the papers to keep ready and the dates that apply.' },
     { slug: 'due-dates', crumb: 'Due dates', title: 'GST, income tax, TDS and ROC due dates', description: 'Month-by-month calendar of statutory due dates in India for GST, income tax, TDS, company law, PF and ESI. Filter it and add it to your calendar.', heading: 'Due dates', lede: 'A month-by-month calendar of the filings and payments most businesses and taxpayers in India deal with.' },
     { slug: 'tax-calculator', crumb: 'Tax calculator', title: 'Old vs new tax regime calculator, 2026-27', description: 'Compare income tax under the old and new regimes for tax year 2026-27, with rebate, marginal relief, surcharge and cess worked out.', heading: 'Tax calculator', lede: 'Compare both regimes with your own figures, including rebate, marginal relief, surcharge and cess.' },
-    { slug: 'about', crumb: 'About', type: 'AboutPage', title: 'About the firm', description: 'MNA Consultancy is a law firm in India that handles chartered accountancy work alongside contracts, notices and disputes.', heading: 'About MNA Consultancy', lede: 'A law firm in India for tax, accounts, registrations and the legal work around them.' },
-    { slug: 'guides', crumb: 'Guides', type: 'CollectionPage', title: 'Guides to tax, GST and business registration', description: 'Plain-language guides from MNA Consultancy: choosing a tax regime, picking a business structure, and when you need GST registration.', heading: 'Guides', lede: 'Short, plain-language answers to the decisions that come before the paperwork.' },
-    { slug: 'faq', crumb: 'Questions', type: 'FAQPage', title: 'Common questions', description: 'Answers to common questions about missed due dates, tax and GST notices, regimes, registration and working with MNA Consultancy.', heading: 'Questions', lede: 'What people usually ask before the work starts.' },
-    { slug: 'contact', crumb: 'Contact', type: 'ContactPage', title: 'Contact', description: 'Contact MNA Consultancy about income tax, GST, audit, company registration, accounting or legal work in India.', heading: 'Contact', lede: 'Tell us what the work is and when it is due.' }
+    { slug: 'about', crumb: 'About', type: 'AboutPage', title: 'About the firm', description: `${site.name} is a law firm in India that handles chartered accountancy work alongside contracts, notices and disputes.`, heading: `About ${site.name}`, lede: 'A law firm in India for tax, accounts, registrations and the legal work around them.' },
+    { slug: 'guides', crumb: 'Guides', type: 'CollectionPage', title: 'Guides to tax, GST and business registration', description: `Plain-language guides from ${site.name}: choosing a tax regime, picking a business structure, and when you need GST registration.`, heading: 'Guides', lede: 'Short, plain-language answers to the decisions that come before the paperwork.' },
+    { slug: 'faq', crumb: 'Questions', type: 'FAQPage', title: 'Common questions', description: `Answers to common questions about missed due dates, tax and GST notices, regimes, registration and working with ${site.name}.`, heading: 'Questions', lede: 'What people usually ask before the work starts.' },
+    { slug: 'contact', crumb: 'Contact', type: 'ContactPage', title: 'Contact', description: `Contact ${site.name} about income tax, GST, audit, company registration, accounting or legal work in India.`, heading: 'Contact', lede: 'Tell us what the work is and when it is due.' }
 ];
 
 for (const page of sectionPages) {
@@ -329,7 +331,7 @@ for (const [slug, crumb, lede] of [
 // 404
 const missing = { path: '/404/', file: '404.html', noindex: true, title: `Page not found | ${site.name}`, description: 'This page does not exist.', heading: 'No entry on this page', lede: 'The address may be mistyped, or the page may have moved.' };
 write(missing, wrap(missing, `        <section class="section"><div class="container lost">
-            <a href="/" class="btn btn--blue">Go to the homepage</a>
+            <a href="/" class="btn btn--green">Go to the homepage</a>
             <a href="/services/" class="btn btn--ink-line">See services</a>
         </div></section>`));
 
@@ -342,8 +344,8 @@ ${built.map((path) => `    <url><loc>${ORIGIN}${path}</loc><lastmod>${TODAY}</la
 `);
 writeFileSync(`${PUBLIC}robots.txt`, `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\n`);
 writeFileSync(`${PUBLIC}site.webmanifest`, `${JSON.stringify({
-    name: site.name, short_name: 'MNA', description: site.description, start_url: '/', display: 'standalone',
-    background_color: '#f4f9ff', theme_color: '#1e90ff',
+    name: site.name, short_name: 'M & A', description: site.description, start_url: '/', display: 'standalone',
+    background_color: '#ffffff', theme_color: '#1c395d',
     icons: [192, 512].map((n) => ({ src: `/img/icon-${n}.png`, sizes: `${n}x${n}`, type: 'image/png' }))
 }, null, 4)}\n`);
 writeFileSync(`${PUBLIC}llms.txt`, `# ${site.name}

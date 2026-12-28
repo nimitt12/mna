@@ -1,6 +1,6 @@
-# MNA Consultancy
+# M & A Consultancy
 
-> MNA Consultancy is a law firm in India that handles income tax, GST, audits, company registration, ROC filings, accounting and legal paperwork.
+> M & A Consultancy is a law firm in India that handles income tax, GST, audits, company registration, ROC filings, accounting and legal paperwork.
 
 ## Services
 

@@ -1,6 +1,6 @@
-# MNA Consultancy
+# M & A Consultancy
 
-Source for the MNA Consultancy website. It is a static site in plain HTML, CSS and JavaScript, with no framework and no dependencies.
+Source for the M & A Consultancy website. It is a static site in plain HTML, CSS and JavaScript, with no framework and no dependencies.
 
 ## Layout
 

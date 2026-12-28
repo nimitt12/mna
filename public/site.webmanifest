@@ -1,11 +1,11 @@
 {
-    "name": "MNA Consultancy",
-    "short_name": "MNA",
-    "description": "MNA Consultancy is a law firm in India that handles income tax, GST, audits, company registration, ROC filings, accounting and legal paperwork.",
+    "name": "M & A Consultancy",
+    "short_name": "M & A",
+    "description": "M & A Consultancy is a law firm in India that handles income tax, GST, audits, company registration, ROC filings, accounting and legal paperwork.",
     "start_url": "/",
     "display": "standalone",
-    "background_color": "#f4f9ff",
-    "theme_color": "#1e90ff",
+    "background_color": "#ffffff",
+    "theme_color": "#1c395d",
     "icons": [
         {
             "src": "/img/icon-192.png",

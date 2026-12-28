@@ -282,7 +282,7 @@
                 'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:Due in 3 days', 'TRIGGER:-P3D', 'END:VALARM',
                 'END:VEVENT'
             ]);
-            const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//MNA Consultancy//Due dates//EN', ...events, 'END:VCALENDAR', ''].join('\r\n');
+            const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//M & A Consultancy//Due dates//EN', ...events, 'END:VCALENDAR', ''].join('\r\n');
             const link = el('a');
             link.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' }));
             link.download = `due-dates-${view.getFullYear()}-${pad(view.getMonth() + 1)}.ics`;
@@ -306,9 +306,9 @@
         const TAU = Math.PI * 2;
         const dpr = Math.min(window.devicePixelRatio || 1, 2);
         const bands = [
-            { r: 0.82, amp: 0.15, petals: 12, swell: 6, lines: 14, speed: 0.10, color: 'rgba(30, 144, 255, 0.65)' },
-            { r: 0.66, amp: 0.11, petals: 18, swell: 9, lines: 12, speed: -0.14, color: 'rgba(9, 74, 148, 0.5)' },
-            { r: 0.53, amp: 0.055, petals: 24, swell: 12, lines: 8, speed: 0.2, color: 'rgba(130, 202, 255, 0.95)' }
+            { r: 0.82, amp: 0.15, petals: 12, swell: 6, lines: 14, speed: 0.10, color: 'rgba(28, 57, 93, 0.5)' },
+            { r: 0.66, amp: 0.11, petals: 18, swell: 9, lines: 12, speed: -0.14, color: 'rgba(35, 127, 93, 0.6)' },
+            { r: 0.53, amp: 0.055, petals: 24, swell: 12, lines: 8, speed: 0.2, color: 'rgba(127, 208, 174, 0.9)' }
         ];
         const pointer = { x: 0, y: 0, pull: 0, target: 0 };
         let w = 0;
@@ -325,7 +325,7 @@
             ctx.lineWidth = 0.8;
 
             // Wavy security lines behind the rosette
-            ctx.strokeStyle = 'rgba(30, 144, 255, 0.22)';
+            ctx.strokeStyle = 'rgba(28, 57, 93, 0.16)';
             ctx.beginPath();
             for (let y = 6; y < h * grown; y += 6) {
                 for (let x = 0; x <= w; x += 8) {
