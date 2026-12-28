@@ -1,0 +1,138 @@
+[
+    {
+        "slug": "income-tax",
+        "name": "Income tax",
+        "summary": "Returns, TDS, planning and replies to notices.",
+        "title": "Income tax returns, TDS and notices",
+        "lede": "For salaried people, professionals, firms and companies: the right return, filed on time, with someone to answer the department if it writes back.",
+        "cats": ["it", "tds"],
+        "guide": "old-or-new-tax-regime",
+        "work": [
+            ["Income tax returns", "Individuals, HUFs, firms, LLPs, companies and trusts, reconciled against AIS and Form 26AS before filing."],
+            ["Tax planning", "Old or new regime, capital gains, and what to do before 31 March rather than after it."],
+            ["TDS and TCS", "Monthly payments, quarterly statements, certificates and corrections."],
+            ["Notices and assessments", "Reading the notice, collecting the evidence, and drafting and filing the reply."],
+            ["Appeals", "Grounds of appeal, written submissions and representation before the appellate authorities."]
+        ],
+        "ready": ["PAN and Aadhaar", "Salary certificate (Form 130, earlier Form 16)", "Bank statements for the full year", "Capital gains statements from your broker or mutual funds", "Home loan interest certificate", "Investment and insurance proofs, if you use the old regime", "Last year's return"]
+    },
+    {
+        "slug": "gst",
+        "name": "GST",
+        "summary": "Registration, monthly returns, refunds and disputes.",
+        "title": "GST registration, returns and refunds",
+        "lede": "Registration to annual return, with purchases matched every month so input credit isn't lost to a supplier who filed late.",
+        "cats": ["gst"],
+        "guide": "when-you-need-gst-registration",
+        "work": [
+            ["Registration", "New registrations, amendments, additional places of business and cancellation."],
+            ["Monthly and quarterly returns", "GSTR-1, GSTR-3B, QRMP payments and composition filings."],
+            ["Input credit matching", "Your purchase register checked against GSTR-2B, with a list of suppliers to chase."],
+            ["Refunds and LUT", "Export refunds, inverted duty refunds and the yearly letter of undertaking."],
+            ["Annual return and notices", "GSTR-9 and 9C, departmental audits, show-cause notices and appeals."]
+        ],
+        "ready": ["PAN of the business and its owners", "Proof of business address: electricity bill, rent agreement or consent letter", "Bank account proof", "Photographs and Aadhaar of owners or partners", "Incorporation certificate or partnership deed", "Sales and purchase registers, if already trading"]
+    },
+    {
+        "slug": "audit",
+        "name": "Audit",
+        "summary": "Statutory, tax, internal and stock audits.",
+        "title": "Statutory, tax and internal audit",
+        "lede": "Books made audit-ready, and the audit itself coordinated from first query to final report. Statutory and tax audit reports are signed by a practising chartered accountant, as the law requires.",
+        "cats": ["roc", "it"],
+        "guide": "company-llp-or-proprietorship",
+        "work": [
+            ["Statutory audit", "Year-end audit of companies, and of LLPs above the audit limits."],
+            ["Tax audit", "Audit of business and professional accounts under the Income-tax Act."],
+            ["Internal audit", "Checks on cash, purchases, payroll and approvals, with findings you can act on."],
+            ["Stock and debtor audit", "Physical verification and ageing, often asked for by banks."],
+            ["Due diligence", "Financial, tax and legal review before you buy, sell or invest in a business."]
+        ],
+        "ready": ["Trial balance and ledgers", "Bank statements and reconciliations", "Fixed asset register", "Stock summary at year end", "GST and TDS returns for the year", "Loan sanction letters and statements", "Previous audit report"]
+    },
+    {
+        "slug": "company-registration",
+        "name": "Company registration",
+        "summary": "Companies, LLPs, firms and the licences to start.",
+        "title": "Company, LLP and firm registration",
+        "lede": "Choose the structure first, then register it once. We handle incorporation and the registrations a new business usually needs in its first weeks.",
+        "cats": ["roc"],
+        "guide": "company-llp-or-proprietorship",
+        "work": [
+            ["Private limited and OPC", "Name approval, digital signatures, charter documents, incorporation, PAN and TAN."],
+            ["LLP and partnership", "LLP incorporation, partnership deeds and registration of firms."],
+            ["Section 8 companies and trusts", "Formation of non-profits, and their tax registrations."],
+            ["Startup and MSME registration", "DPIIT recognition and Udyam registration."],
+            ["Trade licences", "Import export code, FSSAI, shops and establishment, and professional tax."]
+        ],
+        "ready": ["Two or three proposed names", "PAN and Aadhaar of every director or partner", "Recent bank statement or utility bill for each person", "Passport-size photographs", "Proof of the registered office", "No-objection letter from the property owner", "Planned shareholding or profit share"]
+    },
+    {
+        "slug": "roc-compliance",
+        "name": "ROC compliance",
+        "summary": "Annual filings, board papers and changes at the MCA.",
+        "title": "ROC and company law compliance",
+        "lede": "A company has filings to make even in a year when it does no business. We keep the registers, minutes and MCA forms up to date.",
+        "cats": ["roc"],
+        "guide": "company-llp-or-proprietorship",
+        "work": [
+            ["Annual filing", "AOC-4 and MGT-7 or 7A for companies, Forms 8 and 11 for LLPs."],
+            ["Meetings and minutes", "Notices, resolutions, minutes and statutory registers."],
+            ["Changes", "Directors, registered office, name, objects and share capital."],
+            ["Share issues and transfers", "Allotments, transfers, valuations and stamp duty."],
+            ["Closure and revival", "Strike-off, dormant status, and restoring a struck-off company."]
+        ],
+        "ready": ["Certificate of incorporation, MOA and AOA", "Signed financial statements", "Auditor's report", "List of shareholders and directors", "Digital signatures of the signing directors", "Minutes of meetings held in the year"]
+    },
+    {
+        "slug": "accounting-payroll",
+        "name": "Accounting and payroll",
+        "summary": "Books written up monthly. Salaries, PF and ESI run on time.",
+        "title": "Accounting, bookkeeping and payroll",
+        "lede": "Books written up through the year, so that returns, loans and audits start from numbers that are already right.",
+        "cats": ["payroll", "tds"],
+        "guide": "when-you-need-gst-registration",
+        "work": [
+            ["Bookkeeping", "Sales, purchases, expenses and bank entries, in the accounting software you already use."],
+            ["Monthly reports", "Profit and loss, receivables, payables and cash position."],
+            ["Clean-up", "Old years completed, ledgers reconciled and suspense accounts cleared."],
+            ["Payroll", "Salary sheets, payslips, TDS on salary and full and final settlements."],
+            ["PF, ESI and professional tax", "Registration, monthly returns and employee queries."]
+        ],
+        "ready": ["Access to your accounting software or existing books", "Sales and purchase invoices", "Bank and card statements", "Employee list with salary structure", "PF and ESI registration numbers, if any", "Loan and asset details"]
+    },
+    {
+        "slug": "legal",
+        "name": "Contracts and disputes",
+        "summary": "Agreements, trademarks, legal notices and recovery.",
+        "title": "Contracts, trademarks and disputes",
+        "lede": "The legal half of running a business: agreements that say what was agreed, a brand that is registered, and a plan when someone doesn't pay.",
+        "cats": [],
+        "guide": "company-llp-or-proprietorship",
+        "work": [
+            ["Agreements", "Shareholder, partnership, vendor, service, employment, rent and confidentiality agreements."],
+            ["Trademarks", "Search, application, replies to objections, opposition and renewal."],
+            ["Legal notices", "Drafting and replying to notices, including cheque-bounce notices."],
+            ["Recovery", "Delayed MSME payments, arbitration and civil recovery."],
+            ["Tribunals and appeals", "Tax, GST and company law matters, prepared together with the accounts behind them."]
+        ],
+        "ready": ["Any signed agreement or purchase order", "Emails and messages about the matter", "Invoices, ledger and proof of delivery", "Notices already sent or received, with envelopes", "Logo and brand name, for trademarks", "Date of first use of the brand"]
+    },
+    {
+        "slug": "advisory-funding",
+        "name": "Advisory and funding",
+        "summary": "Project reports, loan papers, valuations and budgets.",
+        "title": "Business advisory and funding papers",
+        "lede": "For the decisions that need numbers behind them: a loan, a new partner, a second location, or a price for the business.",
+        "cats": [],
+        "guide": "company-llp-or-proprietorship",
+        "work": [
+            ["Project reports and CMA data", "Projections and working capital papers in the form banks ask for."],
+            ["Loan applications", "Term loans, working capital and government-backed MSME schemes."],
+            ["Budgets and cash flow", "A yearly plan, and a monthly look at how far you are from it."],
+            ["Valuation support", "Papers for share issues, transfers and buyouts, with a registered valuer where the law needs one."],
+            ["Restructuring", "Converting a proprietorship or firm, bringing in partners, and succession."]
+        ],
+        "ready": ["Financial statements for the last three years", "Income tax and GST returns", "Existing loan statements", "Quotations for machinery or premises", "Property papers, if offering security", "A short note on what the money is for"]
+    }
+]

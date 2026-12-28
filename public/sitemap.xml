@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url><loc>http://localhost:8080/</loc><lastmod>2026-12-28</lastmod></url>
+    <url><loc>http://localhost:8080/services/</loc><lastmod>2026-12-28</lastmod></url>
+    <url><loc>http://localhost:8080/due-dates/</loc><lastmod>2026-12-28</lastmod></url>
+    <url><loc>http://localhost:8080/tax-calculator/</loc><lastmod>2026-12-28</lastmod></url>
+    <url><loc>http://localhost:8080/about/</loc><lastmod>2026-12-28</lastmod></url>
+    <url><loc>http://localhost:8080/guides/</loc><lastmod>2026-12-28</lastmod></url>
+    <url><loc>http://localhost:8080/faq/</loc><lastmod>2026-12-28</lastmod></url>
+    <url><loc>http://localhost:8080/contact/</loc><lastmod>2026-12-28</lastmod></url>
+    <url><loc>http://localhost:8080/services/income-tax/</loc><lastmod>2026-12-28</lastmod></url>
+    <url><loc>http://localhost:8080/services/gst/</loc><lastmod>2026-12-28</lastmod></url>
+    <url><loc>http://localhost:8080/services/audit/</loc><lastmod>2026-12-28</lastmod></url>
+    <url><loc>http://localhost:8080/services/company-registration/</loc><lastmod>2026-12-28</lastmod></url>
+    <url><loc>http://localhost:8080/services/roc-compliance/</loc><lastmod>2026-12-28</lastmod></url>
+    <url><loc>http://localhost:8080/services/accounting-payroll/</loc><lastmod>2026-12-28</lastmod></url>
+    <url><loc>http://localhost:8080/services/legal/</loc><lastmod>2026-12-28</lastmod></url>
+    <url><loc>http://localhost:8080/services/advisory-funding/</loc><lastmod>2026-12-28</lastmod></url>
+    <url><loc>http://localhost:8080/guides/old-or-new-tax-regime/</loc><lastmod>2026-12-28</lastmod></url>
+    <url><loc>http://localhost:8080/guides/company-llp-or-proprietorship/</loc><lastmod>2026-12-28</lastmod></url>
+    <url><loc>http://localhost:8080/guides/when-you-need-gst-registration/</loc><lastmod>2026-12-28</lastmod></url>
+    <url><loc>http://localhost:8080/disclaimer/</loc><lastmod>2026-12-28</lastmod></url>
+    <url><loc>http://localhost:8080/privacy/</loc><lastmod>2026-12-28</lastmod></url>
+</urlset>

@@ -1,0 +1,209 @@
+    <main id="main">
+        <!-- ============ HERO ============ -->
+        <section class="hero cloth" id="top">
+            <div class="container hero__grid">
+                <div class="hero__copy">
+                    <h1 class="hero__title">
+                        <span class="hero__line">Tax, accounts</span>
+                        <span class="hero__line">and law, kept</span>
+                        <span class="hero__line">in one book.</span>
+                    </h1>
+                    <p class="hero__lede">{{site.name}} is a law firm that takes care of chartered accountancy work: returns, registrations, audits and books, together with the contracts and disputes that come with them.</p>
+                    <div class="hero__ctas">
+                        <a href="/contact/" data-scroll="contact" class="btn btn--haldi">Talk to us</a>
+                        <a href="/services/" data-scroll="services" class="btn btn--line">See what we handle</a>
+                    </div>
+                </div>
+
+                <a class="revenue" href="/due-dates/" data-scroll="due-dates">
+                    <span class="revenue__sheet">
+                        <canvas class="revenue__art" aria-hidden="true"></canvas>
+                        <span class="revenue__top">Next statutory date</span>
+                        <span class="revenue__mid">
+                            <span class="revenue__num js-next-days">–</span>
+                            <span class="revenue__unit js-next-unit">days left</span>
+                        </span>
+                        <span class="revenue__foot">
+                            <strong class="js-next-title">See the calendar</strong>
+                            <span class="js-next-date"></span>
+                        </span>
+                    </span>
+                </a>
+            </div>
+            <div class="stitch" aria-hidden="true"></div>
+        </section>
+
+        <!-- ============ SERVICES ============ -->
+        <section class="section services" id="services">
+            <div class="container">
+                <div class="section__head">
+                    <h2>What we handle</h2>
+                    <p>Eight kinds of work, often for the same client. A company registration leads to GST, GST leads to books, and books lead to returns.</p>
+                </div>
+                <div class="services__grid">
+                    <ul class="services__list">{{servicesList}}</ul>
+                    <div class="services__book" aria-hidden="true">{{servicesSheets}}</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ DUE DATES ============ -->
+        <section class="section dates" id="due-dates">
+            <div class="container">
+                <div class="section__head">
+                    <h2>What falls due, and when</h2>
+                    <p>Statutory dates for GST, income tax, TDS, company law and payroll. Pick what applies to you, then add the month to your calendar.</p>
+                </div>
+                <div class="dates__filters" role="group" aria-label="Show dates for"></div>
+                <div class="dates__grid">
+                    <div class="dates__side">
+                        <div class="dates__switch">
+                            <button type="button" class="round" data-month="-1" aria-label="Previous month"><svg class="icon icon--back" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+                            <h3 class="dates__month" aria-live="polite"></h3>
+                            <button type="button" class="round" data-month="1" aria-label="Next month"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+                        </div>
+                        <div class="dates__cal" aria-hidden="true"></div>
+                        <button type="button" class="btn btn--ink dates__ics">Add this month to my calendar</button>
+                    </div>
+                    <ol class="dates__list"></ol>
+                </div>
+                <noscript><p>Turn on JavaScript to see the month-by-month calendar. Each <a href="/services/">service page</a> also lists the dates that apply to it.</p></noscript>
+                <p class="fineprint">Dates are the standard statutory ones, last reviewed in December 2026. The government often extends them, and some differ by state or turnover. Confirm on the official portal, or with us, before relying on a date.</p>
+            </div>
+        </section>
+
+        <!-- ============ TAX CALCULATOR ============ -->
+        <section class="section calc" id="tax-calculator">
+            <div class="container">
+                <div class="section__head">
+                    <h2>Old regime or new?</h2>
+                    <p>Enter your yearly figures to compare the two for 1 April 2026 to 31 March 2027. Nothing you type leaves this page.</p>
+                </div>
+                <form class="calc__grid" autocomplete="off">
+                    <div class="calc__inputs">
+                        <fieldset class="seg">
+                            <legend>My income is mainly from</legend>
+                            <label><input type="radio" name="kind" value="salary" checked><span>Salary or pension</span></label>
+                            <label><input type="radio" name="kind" value="other"><span>Business or other</span></label>
+                        </fieldset>
+                        <fieldset class="seg">
+                            <legend>My age</legend>
+                            <label><input type="radio" name="age" value="0" checked><span>Below 60</span></label>
+                            <label><input type="radio" name="age" value="60"><span>60 to 79</span></label>
+                            <label><input type="radio" name="age" value="80"><span>80 or above</span></label>
+                        </fieldset>
+                        <div class="field-range">
+                            <label for="income">Yearly income before deductions</label>
+                            <span class="money"><span aria-hidden="true">₹</span><input type="text" inputmode="numeric" id="income" name="income" value="18,00,000"></span>
+                            <input type="range" min="0" max="10000000" step="50000" value="1800000" aria-label="Yearly income slider" data-for="income">
+                        </div>
+                        <div class="field-range">
+                            <label for="c80">PF, insurance, ELSS and similar <small>up to ₹1.5 lakh counts</small></label>
+                            <span class="money"><span aria-hidden="true">₹</span><input type="text" inputmode="numeric" id="c80" name="c80" value="1,50,000"></span>
+                            <input type="range" min="0" max="150000" step="5000" value="150000" aria-label="PF, insurance and ELSS slider" data-for="c80">
+                        </div>
+                        <div class="field-range">
+                            <label for="home">Home loan interest, own house <small>up to ₹2 lakh counts</small></label>
+                            <span class="money"><span aria-hidden="true">₹</span><input type="text" inputmode="numeric" id="home" name="home" value="0"></span>
+                            <input type="range" min="0" max="200000" step="5000" value="0" aria-label="Home loan interest slider" data-for="home">
+                        </div>
+                        <div class="field-range">
+                            <label for="rest">House rent exemption, health insurance, own NPS</label>
+                            <span class="money"><span aria-hidden="true">₹</span><input type="text" inputmode="numeric" id="rest" name="rest" value="25,000"></span>
+                            <input type="range" min="0" max="1000000" step="5000" value="25000" aria-label="House rent, health insurance and NPS slider" data-for="rest">
+                        </div>
+                    </div>
+
+                    <div class="calc__book">
+                        <table>
+                            <caption class="sr-only">Tax under each regime</caption>
+                            <thead><tr><td></td><th scope="col" data-col="new">New regime</th><th scope="col" data-col="old">Old regime</th></tr></thead>
+                            <tbody>
+                                <tr><th scope="row">Deductions</th><td data-out="new.deductions"></td><td data-out="old.deductions"></td></tr>
+                                <tr><th scope="row">Taxable income</th><td data-out="new.taxable"></td><td data-out="old.taxable"></td></tr>
+                                <tr><th scope="row">Tax on slabs</th><td data-out="new.slab"></td><td data-out="old.slab"></td></tr>
+                                <tr><th scope="row">Rebate and relief</th><td data-out="new.relief"></td><td data-out="old.relief"></td></tr>
+                                <tr><th scope="row">Surcharge</th><td data-out="new.surcharge"></td><td data-out="old.surcharge"></td></tr>
+                                <tr><th scope="row">Cess, 4%</th><td data-out="new.cess"></td><td data-out="old.cess"></td></tr>
+                            </tbody>
+                            <tfoot><tr><th scope="row">Tax to pay</th><td data-out="new.total"></td><td data-out="old.total"></td></tr></tfoot>
+                        </table>
+                        <output class="verdict" for="income c80 home rest"><span class="verdict__text"></span></output>
+                    </div>
+                </form>
+                <p class="fineprint">An estimate for resident individuals with income taxed at slab rates. It leaves out capital gains, special-rate income, let-out property, relief under tax treaties and interest for late payment.</p>
+            </div>
+        </section>
+
+        <!-- ============ ABOUT ============ -->
+        <section class="section about cloth" id="about">
+            <div class="container">
+                <div class="about__top">
+                    <h2>A law firm that keeps the books as well.</h2>
+                    <div class="about__text">
+                        <p>A tax notice is a legal question about an accounting entry. A shareholder agreement decides how a balance sheet is drawn. When different people handle each side, you end up carrying papers between them.</p>
+                        <p>{{site.name}} does both. The people who draft your reply can see the ledger behind it, and the people who write up your ledger know what a notice will ask for.</p>
+                    </div>
+                </div>
+                <h3 class="about__how">How a piece of work moves</h3>
+                <div class="stitch stitch--steps" aria-hidden="true"></div>
+                <ol class="steps">
+                    <li><h4>You tell us what's going on</h4><p>A call or a message is enough. Send the notice, the last return, or just the question.</p></li>
+                    <li><h4>You get a list and a quote</h4><p>The documents we need, the dates that apply and the fee, before any work starts.</p></li>
+                    <li><h4>We prepare, you approve</h4><p>You see the return, form or draft before it is filed or sent.</p></li>
+                    <li><h4>It's filed, and you get the proof</h4><p>Acknowledgements and final copies come to you, and the next due date goes on the list.</p></li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ============ GUIDES ============ -->
+        <section class="section guides" id="guides">
+            <div class="container">
+                <div class="section__head">
+                    <h2>Worth reading first</h2>
+                    <p>Plain-language guides to the questions that come up before any work starts.</p>
+                </div>
+                <div class="guides__list">{{guidesList}}</div>
+            </div>
+        </section>
+
+        <!-- ============ FAQ ============ -->
+        <section class="section faq" id="faq">
+            <div class="container faq__grid">
+                <h2>Common questions</h2>
+                <div class="faq__list">{{faqList}}</div>
+            </div>
+        </section>
+
+        <!-- ============ CONTACT ============ -->
+        <section class="section contact cloth" id="contact">
+            <div class="container contact__grid">
+                <div class="contact__copy">
+                    <h2>Tell us what needs sorting.</h2>
+                    <p>Write a line or two about the work. If you have a notice or a due date coming up, mention the date first.</p>
+                    <dl class="contact__details">{{contactDetails}}</dl>
+                </div>
+                <form class="slip" novalidate>
+                    <div class="slip__row">
+                        <label for="f-name">Your name</label>
+                        <input id="f-name" name="name" type="text" autocomplete="name" required>
+                    </div>
+                    <div class="slip__row">
+                        <label for="f-reach">Phone or email</label>
+                        <input id="f-reach" name="reach" type="text" required>
+                    </div>
+                    <div class="slip__row">
+                        <label for="f-service">What is it about?</label>
+                        <select id="f-service" name="service">{{serviceOptions}}</select>
+                    </div>
+                    <div class="slip__row">
+                        <label for="f-message">Your message</label>
+                        <textarea id="f-message" name="message" rows="4" required></textarea>
+                    </div>
+                    <p class="slip__error" role="alert"></p>
+                    <div class="slip__actions">{{formActions}}</div>
+                    <p class="slip__note">{{formNote}}</p>
+                </form>
+            </div>
+        </section>
+    </main>

@@ -1,0 +1,22 @@
+# MNA Consultancy
+
+> MNA Consultancy is a law firm in India that handles income tax, GST, audits, company registration, ROC filings, accounting and legal paperwork.
+
+## Services
+
+- [Income tax](http://localhost:8080/services/income-tax/): Returns, TDS, planning and replies to notices.
+- [GST](http://localhost:8080/services/gst/): Registration, monthly returns, refunds and disputes.
+- [Audit](http://localhost:8080/services/audit/): Statutory, tax, internal and stock audits.
+- [Company registration](http://localhost:8080/services/company-registration/): Companies, LLPs, firms and the licences to start.
+- [ROC compliance](http://localhost:8080/services/roc-compliance/): Annual filings, board papers and changes at the MCA.
+- [Accounting and payroll](http://localhost:8080/services/accounting-payroll/): Books written up monthly. Salaries, PF and ESI run on time.
+- [Contracts and disputes](http://localhost:8080/services/legal/): Agreements, trademarks, legal notices and recovery.
+- [Advisory and funding](http://localhost:8080/services/advisory-funding/): Project reports, loan papers, valuations and budgets.
+
+## Tools and guides
+
+- [Due dates](http://localhost:8080/due-dates/): statutory calendar for GST, income tax, TDS, company law, PF and ESI
+- [Tax calculator](http://localhost:8080/tax-calculator/): old and new regime compared for 2026-27
+- [Old or new tax regime: how to decide](http://localhost:8080/guides/old-or-new-tax-regime/): The slabs side by side, what each regime lets you deduct, and the one question that settles it for most people.
+- [Company, LLP or proprietorship?](http://localhost:8080/guides/company-llp-or-proprietorship/): How the common business structures differ on liability, tax, yearly filings and raising money.
+- [When you need GST registration](http://localhost:8080/guides/when-you-need-gst-registration/): Turnover limits for goods and services, who must register regardless of turnover, and the papers to collect.
