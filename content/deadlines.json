@@ -24,7 +24,7 @@
         { "cat": "gst", "title": "GSTR-3B", "period": "month", "day": 20, "months": "all", "when": "20th of the next month", "note": "Summary return and tax payment, monthly filers.", "main": true },
         { "cat": "gst", "title": "GSTR-3B (quarterly)", "period": "quarter", "day": 22, "months": [1, 4, 7, 10], "when": "22nd or 24th after each quarter", "note": "QRMP filers. 22nd or 24th depending on your state." },
         { "cat": "gst", "title": "PMT-06 payment", "period": "month", "day": 25, "months": [2, 3, 5, 6, 8, 9, 11, 12], "when": "25th, first two months of a quarter", "note": "Monthly tax deposit for QRMP filers." },
-        { "cat": "gst", "title": "GSTR-4", "period": "year", "day": 30, "months": [4], "when": "30 April", "note": "Annual return for composition dealers." },
+        { "cat": "gst", "title": "GSTR-4", "period": "year", "day": 30, "months": [6], "when": "30 June", "note": "Annual return for composition dealers." },
         { "cat": "roc", "title": "MSME Form 1", "period": "", "day": 30, "months": [4], "when": "30 April and 31 October", "note": "Companies with dues to micro and small suppliers beyond 45 days, October to March." },
         { "cat": "roc", "title": "LLP Form 11", "period": "year", "day": 30, "months": [5], "when": "30 May", "note": "Annual return for every LLP, active or not." },
         { "cat": "tds", "title": "TDS statements, Forms 138, 140 and 144", "period": "quarter", "day": 31, "months": [1, 5, 7, 10], "when": "31 January, May, July and October", "note": "Earlier Forms 24Q, 26Q and 27Q.", "main": true },
