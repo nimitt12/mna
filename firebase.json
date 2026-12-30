@@ -5,6 +5,20 @@
     "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
     "cleanUrls": true,
     "trailingSlash": true,
+    "redirects": [
+      { "source": "/services/income-tax", "destination": "/services/taxation/", "type": 301 },
+      { "source": "/services/income-tax/", "destination": "/services/taxation/", "type": 301 },
+      { "source": "/services/gst", "destination": "/services/taxation/", "type": 301 },
+      { "source": "/services/gst/", "destination": "/services/taxation/", "type": 301 },
+      { "source": "/services/company-registration", "destination": "/services/corporate-compliances/", "type": 301 },
+      { "source": "/services/company-registration/", "destination": "/services/corporate-compliances/", "type": 301 },
+      { "source": "/services/roc-compliance", "destination": "/services/corporate-compliances/", "type": 301 },
+      { "source": "/services/roc-compliance/", "destination": "/services/corporate-compliances/", "type": 301 },
+      { "source": "/services/legal", "destination": "/services/", "type": 301 },
+      { "source": "/services/legal/", "destination": "/services/", "type": 301 },
+      { "source": "/due-dates", "destination": "/services/taxation/#due-dates", "type": 301 },
+      { "source": "/due-dates/", "destination": "/services/taxation/#due-dates", "type": 301 }
+    ],
     "headers": [
       {
         "source": "**",

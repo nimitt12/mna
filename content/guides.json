@@ -1,5 +1,6 @@
 [
-    { "slug": "old-or-new-tax-regime", "title": "Old or new tax regime: how to decide", "summary": "The slabs side by side, what each regime lets you deduct, and the one question that settles it for most people.", "date": "2026-12-28", "service": "income-tax" },
-    { "slug": "company-llp-or-proprietorship", "title": "Company, LLP or proprietorship?", "summary": "How the common business structures differ on liability, tax, yearly filings and raising money.", "date": "2026-12-28", "service": "company-registration" },
-    { "slug": "when-you-need-gst-registration", "title": "When you need GST registration", "summary": "Turnover limits for goods and services, who must register regardless of turnover, and the papers to collect.", "date": "2026-12-28", "service": "gst" }
+    { "slug": "company-llp-or-proprietorship", "title": "Choosing the Right Business Structure", "summary": "Compare liability, tax, compliance and funding options before you start.", "date": "2026-12-28", "service": "corporate-compliances" },
+    { "slug": "old-or-new-tax-regime", "title": "Old or New Tax Regime", "summary": "Understand which option may suit your income and deductions in India.", "date": "2026-12-28", "service": "taxation" },
+    { "slug": "why-monthly-accounting-matters", "title": "Why Monthly Accounting Matters", "summary": "See how up-to-date books support better cash flow and business decisions.", "date": "2026-12-30", "service": "accounting-payroll" },
+    { "slug": "when-you-need-gst-registration", "title": "When you need GST registration", "summary": "Turnover limits for goods and services, who must register regardless of turnover, and the papers to collect.", "date": "2026-12-28", "service": "taxation", "unlisted": true }
 ]

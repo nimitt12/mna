@@ -5,30 +5,20 @@
                 <div class="hero__copy">
                     <h1 class="hero__title">
                         <span class="hero__line">Tax, accounts</span>
-                        <span class="hero__line">and law, kept</span>
-                        <span class="hero__line">in one book.</span>
+                        <span class="hero__line">and management,</span>
+                        <span class="hero__line">kept in one book.</span>
                     </h1>
-                    <p class="hero__lede">{{site.name}} is a law firm that takes care of chartered accountancy work: returns, registrations, audits and books, together with the contracts and disputes that come with them.</p>
+                    <p class="hero__lede">With 15 years of experience and active operations in India, the UAE, and the US, {{site.nameText}} delivers end-to-end solutions in taxation, accounting, compliance, and management advisory—helping businesses and individuals move forward with confidence.</p>
                     <div class="hero__ctas">
                         <a href="/contact/" data-scroll="contact" class="btn btn--green">Talk to us</a>
                         <a href="/services/" data-scroll="services" class="btn btn--ink-line">See what we handle</a>
                     </div>
                 </div>
 
-                <a class="revenue" href="/due-dates/" data-scroll="due-dates">
-                    <span class="revenue__sheet">
-                        <canvas class="revenue__art" aria-hidden="true"></canvas>
-                        <span class="revenue__top">Next statutory date</span>
-                        <span class="revenue__mid">
-                            <span class="revenue__num js-next-days">–</span>
-                            <span class="revenue__unit js-next-unit">days left</span>
-                        </span>
-                        <span class="revenue__foot">
-                            <strong class="js-next-title">See the calendar</strong>
-                            <span class="js-next-date"></span>
-                        </span>
-                    </span>
-                </a>
+                <div class="seal" aria-hidden="true">
+                    <canvas class="guilloche"></canvas>
+                    <svg class="seal__mark"><use href="#logo-mark"/></svg>
+                </div>
             </div>
             <div class="stitch" aria-hidden="true"></div>
         </section>
@@ -38,7 +28,7 @@
             <div class="container">
                 <div class="section__head">
                     <h2>What we handle</h2>
-                    <p>Eight kinds of work, often for the same client. A company registration leads to GST, GST leads to books, and books lead to returns.</p>
+                    <p class="services__sub">Areas of expertise</p>
                 </div>
                 <div class="services__grid">
                     <ul class="services__list">{{servicesList}}</ul>
@@ -47,37 +37,12 @@
             </div>
         </section>
 
-        <!-- ============ DUE DATES ============ -->
-        <section class="section dates" id="due-dates">
-            <div class="container">
-                <div class="section__head">
-                    <h2>What falls due, and when</h2>
-                    <p>Statutory dates for GST, income tax, TDS, company law and payroll. Pick what applies to you, then add the month to your calendar.</p>
-                </div>
-                <div class="dates__filters" role="group" aria-label="Show dates for"></div>
-                <div class="dates__grid">
-                    <div class="dates__side">
-                        <div class="dates__switch">
-                            <button type="button" class="round" data-month="-1" aria-label="Previous month"><svg class="icon icon--back" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-                            <h3 class="dates__month" aria-live="polite"></h3>
-                            <button type="button" class="round" data-month="1" aria-label="Next month"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
-                        </div>
-                        <div class="dates__cal" aria-hidden="true"></div>
-                        <button type="button" class="btn btn--ink dates__ics">Add this month to my calendar</button>
-                    </div>
-                    <ol class="dates__list"></ol>
-                </div>
-                <noscript><p>Turn on JavaScript to see the month-by-month calendar. Each <a href="/services/">service page</a> also lists the dates that apply to it.</p></noscript>
-                <p class="fineprint">Dates are the standard statutory ones, last reviewed in December 2026. The government often extends them, and some differ by state or turnover. Confirm on the official portal, or with us, before relying on a date.</p>
-            </div>
-        </section>
-
         <!-- ============ TAX CALCULATOR ============ -->
         <section class="section calc" id="tax-calculator">
             <div class="container">
                 <div class="section__head">
                     <h2>Old regime or new?</h2>
-                    <p>Enter your yearly figures to compare the two for 1 April 2026 to 31 March 2027. Nothing you type leaves this page.</p>
+                    <p>For income tax in India. Enter your yearly figures to compare the two for 1 April 2026 to 31 March 2027. Nothing you type leaves this page.</p>
                 </div>
                 <form class="calc__grid" autocomplete="off">
                     <div class="calc__inputs">
@@ -139,19 +104,20 @@
         <section class="section about cloth" id="about">
             <div class="container">
                 <div class="about__top">
-                    <h2>A law firm that keeps the books as well.</h2>
+                    <h2>Your Single Partner for Accounting, Compliance, and Growth.</h2>
                     <div class="about__text">
-                        <p>A tax notice is a legal question about an accounting entry. A shareholder agreement decides how a balance sheet is drawn. When different people handle each side, you end up carrying papers between them.</p>
-                        <p>{{site.name}} does both. The people who draft your reply can see the ledger behind it, and the people who write up your ledger know what a notice will ask for.</p>
+                        <p>{{site.nameText}} brings your financial and business needs together under one roof. We keep your books accurate and up to date, manage your tax filings, audits, registrations and statutory deadlines, and help you plan ahead with management reports, budgeting, cash flow planning and funding support.</p>
+                        <p>Instead of coordinating between several advisers, you deal with one team that understands your business, so you can make decisions with clarity and focus on growth.</p>
                     </div>
                 </div>
-                <h3 class="about__how">How a piece of work moves</h3>
+                <h3 class="about__how">How We Work</h3>
                 <div class="stitch stitch--steps" aria-hidden="true"></div>
                 <ol class="steps">
-                    <li><h4>You tell us what's going on</h4><p>A call or a message is enough. Send the notice, the last return, or just the question.</p></li>
-                    <li><h4>You get a list and a quote</h4><p>The documents we need, the dates that apply and the fee, before any work starts.</p></li>
-                    <li><h4>We prepare, you approve</h4><p>You see the return, form or draft before it is filed or sent.</p></li>
-                    <li><h4>It's filed, and you get the proof</h4><p>Acknowledgements and final copies come to you, and the next due date goes on the list.</p></li>
+                    <li><h4>Share Your Requirements</h4><p>Get in touch through any convenient channel and tell us about your business and the support you need.</p></li>
+                    <li><h4>Scope and Quotation</h4><p>We define the scope of work, timelines and fee before we begin.</p></li>
+                    <li><h4>Information Collection and Review</h4><p>You share the relevant information, and we review it and clarify any gaps.</p></li>
+                    <li><h4>Execution and Approval</h4><p>We carry out the work and seek your review and approval where required.</p></li>
+                    <li><h4>Delivery and Ongoing Support</h4><p>We share the final deliverables and remain available for follow-up and future requirements.</p></li>
                 </ol>
             </div>
         </section>
@@ -160,8 +126,8 @@
         <section class="section guides" id="guides">
             <div class="container">
                 <div class="section__head">
-                    <h2>Worth reading first</h2>
-                    <p>Plain-language guides to the questions that come up before any work starts.</p>
+                    <h2>Insights and Guides</h2>
+                    <p>Practical guidance to help you make informed tax, accounting and business decisions.</p>
                 </div>
                 <div class="guides__list">{{guidesList}}</div>
             </div>
@@ -179,25 +145,31 @@
         <section class="section contact cloth" id="contact">
             <div class="container contact__grid">
                 <div class="contact__copy">
-                    <h2>Tell us what needs sorting.</h2>
-                    <p>Write a line or two about the work. If you have a notice or a due date coming up, mention the date first.</p>
+                    <h2>Let’s Discuss Your Requirements</h2>
+                    <p>Tell us briefly about the support you need. Please mention any important timelines.</p>
                     <dl class="contact__details">{{contactDetails}}</dl>
                 </div>
                 <form class="slip" novalidate>
                     <div class="slip__row">
-                        <label for="f-name">Your name</label>
+                        <label for="f-name">Name</label>
                         <input id="f-name" name="name" type="text" autocomplete="name" required>
                     </div>
                     <div class="slip__row">
-                        <label for="f-reach">Phone or email</label>
+                        <label for="f-reach">Contact details <small>phone or email</small></label>
                         <input id="f-reach" name="reach" type="text" required>
                     </div>
-                    <div class="slip__row">
-                        <label for="f-service">What is it about?</label>
-                        <select id="f-service" name="service">{{serviceOptions}}</select>
+                    <div class="slip__pair">
+                        <div class="slip__row">
+                            <label for="f-country">Country</label>
+                            <select id="f-country" name="country" autocomplete="country-name" required><option value="">Select</option>{{countryOptions}}</select>
+                        </div>
+                        <div class="slip__row">
+                            <label for="f-service">Service required</label>
+                            <select id="f-service" name="service" required><option value="">Select</option>{{serviceOptions}}</select>
+                        </div>
                     </div>
                     <div class="slip__row">
-                        <label for="f-message">Your message</label>
+                        <label for="f-message">Message</label>
                         <textarea id="f-message" name="message" rows="4" required></textarea>
                     </div>
                     <p class="slip__error" role="alert"></p>

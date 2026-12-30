@@ -295,12 +295,13 @@
     }
 
     /* ------------------------------------------------------------------
-       Revenue stamp: a guilloche rosette, the pattern printed on stamp
-       paper and banknotes. It draws itself, turns slowly and bends
+       Guilloche rosette, the pattern printed on stamp paper and banknotes:
+       a seal on the homepage, a revenue stamp on the Taxation page. It draws itself, turns slowly and bends
        towards the pointer.
        ------------------------------------------------------------------ */
 
-    const art = $('.revenue__art');
+    const art = $('.guilloche');
+    const stampBox = art?.closest('.revenue');
     const ctx = art?.getContext('2d');
     if (ctx) {
         const TAU = Math.PI * 2;
@@ -324,10 +325,10 @@
             const R = w * 0.5;
             ctx.lineWidth = 0.8;
 
-            // Wavy security lines behind the rosette
+            // Wavy security lines behind the rosette, on the stamp only
             ctx.strokeStyle = 'rgba(28, 57, 93, 0.16)';
             ctx.beginPath();
-            for (let y = 6; y < h * grown; y += 6) {
+            for (let y = 6; stampBox && y < h * grown; y += 6) {
                 for (let x = 0; x <= w; x += 8) {
                     const yy = y + Math.sin(x * 0.045 + y * 0.03 + time * 0.4) * 5;
                     if (x === 0) ctx.moveTo(x, yy);
@@ -382,21 +383,20 @@
         new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; start(); }).observe(art);
         document.addEventListener('visibilitychange', start);
 
-        const hero = $('.hero');
-        const stampBox = $('.revenue');
+        const hero = art.closest('.hero, .page-hero');
         if (finePointer && !reduceMotion) {
             hero.addEventListener('pointermove', (e) => {
                 const r = art.getBoundingClientRect();
                 pointer.x = e.clientX - r.left - r.width / 2;
                 pointer.y = e.clientY - r.top - r.height / 2;
                 pointer.target = 1;
-                stampBox.style.setProperty('--px', ((e.clientX / window.innerWidth) * 2 - 1).toFixed(3));
-                stampBox.style.setProperty('--py', ((e.clientY / window.innerHeight) * 2 - 1).toFixed(3));
+                stampBox?.style.setProperty('--px', ((e.clientX / window.innerWidth) * 2 - 1).toFixed(3));
+                stampBox?.style.setProperty('--py', ((e.clientY / window.innerHeight) * 2 - 1).toFixed(3));
             });
             hero.addEventListener('pointerleave', () => {
                 pointer.target = 0;
-                stampBox.style.setProperty('--px', 0);
-                stampBox.style.setProperty('--py', 0);
+                stampBox?.style.setProperty('--px', 0);
+                stampBox?.style.setProperty('--py', 0);
             });
         }
     }
@@ -544,13 +544,8 @@
     }
 
     /* ------------------------------------------------------------------
-       Document checklist and contact form
+       Contact form
        ------------------------------------------------------------------ */
-
-    $('.ready__copy')?.addEventListener('click', () => {
-        const lines = $$('.ready li').map((li) => `${$('input', li).checked ? '[x]' : '[ ]'} ${li.textContent.trim()}`);
-        copy(`${$('h1').textContent}: papers to keep ready\n${lines.join('\n')}`, 'List copied');
-    });
 
     const slip = $('.slip');
     slip?.addEventListener('submit', (e) => {
@@ -562,7 +557,7 @@
             return missing;
         });
         if (empty.length) {
-            error.textContent = `Please fill in: ${empty.map((field) => field.labels[0].textContent.toLowerCase()).join(', ')}.`;
+            error.textContent = `Please fill in: ${empty.map((field) => field.labels[0].firstChild.textContent.trim().toLowerCase()).join(', ')}.`;
             empty[0].focus();
             return;
         }
@@ -570,7 +565,7 @@
 
         const f = slip.elements;
         const subject = `Enquiry: ${f.service.value}`;
-        const body = `${subject}\n\n${f.message.value.trim()}\n\n${f.name.value.trim()}\n${f.reach.value.trim()}`;
+        const body = `${subject}\nCountry: ${f.country.value}\n\n${f.message.value.trim()}\n\n${f.name.value.trim()}\n${f.reach.value.trim()}`;
         const { via, to } = (e.submitter || $('[data-via]', slip)).dataset;
         if (via === 'whatsapp') window.open(`https://wa.me/${to}?text=${encodeURIComponent(body)}`, '_blank', 'noopener');
         else if (via === 'email') location.href = `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;

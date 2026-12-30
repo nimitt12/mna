@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mnaconsultancy.in/sitemap.xml
+Sitemap: https://www.mnaconsultancy.in/sitemap.xml

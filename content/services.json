@@ -1,138 +1,133 @@
 [
     {
-        "slug": "income-tax",
-        "name": "Income tax",
-        "summary": "Returns, TDS, planning and replies to notices.",
-        "title": "Income tax returns, TDS and notices",
-        "lede": "For salaried people, professionals, firms and companies: the right return, filed on time, with someone to answer the department if it writes back.",
-        "cats": ["it", "tds"],
+        "slug": "taxation",
+        "name": "Taxation",
+        "title": "Taxation: income tax, GST and overseas tax",
+        "lede": "Income tax and GST in India, and tax filings and advice for the USA, the UAE and Canada.",
+        "panel": ["India: income tax and GST", "USA: tax returns, sales tax", "UAE: Corporate Tax and VAT", "Canada: T1, T2 and GST/HST", "Due dates and tax calculator"],
+        "areas": ["India", "United States", "United Arab Emirates", "Canada"],
+        "cats": [],
+        "calendar": true,
         "guide": "old-or-new-tax-regime",
-        "work": [
-            ["Income tax returns", "Individuals, HUFs, firms, LLPs, companies and trusts, reconciled against AIS and Form 26AS before filing."],
-            ["Tax planning", "Old or new regime, capital gains, and what to do before 31 March rather than after it."],
-            ["TDS and TCS", "Monthly payments, quarterly statements, certificates and corrections."],
-            ["Notices and assessments", "Reading the notice, collecting the evidence, and drafting and filing the reply."],
-            ["Appeals", "Grounds of appeal, written submissions and representation before the appellate authorities."]
-        ],
-        "ready": ["PAN and Aadhaar", "Salary certificate (Form 130, earlier Form 16)", "Bank statements for the full year", "Capital gains statements from your broker or mutual funds", "Home loan interest certificate", "Investment and insurance proofs, if you use the old regime", "Last year's return"]
-    },
-    {
-        "slug": "gst",
-        "name": "GST",
-        "summary": "Registration, monthly returns, refunds and disputes.",
-        "title": "GST registration, returns and refunds",
-        "lede": "Registration to annual return, with purchases matched every month so input credit isn't lost to a supplier who filed late.",
-        "cats": ["gst"],
-        "guide": "when-you-need-gst-registration",
-        "work": [
-            ["Registration", "New registrations, amendments, additional places of business and cancellation."],
-            ["Monthly and quarterly returns", "GSTR-1, GSTR-3B, QRMP payments and composition filings."],
-            ["Input credit matching", "Your purchase register checked against GSTR-2B, with a list of suppliers to chase."],
-            ["Refunds and LUT", "Export refunds, inverted duty refunds and the yearly letter of undertaking."],
-            ["Annual return and notices", "GSTR-9 and 9C, departmental audits, show-cause notices and appeals."]
-        ],
-        "ready": ["PAN of the business and its owners", "Proof of business address: electricity bill, rent agreement or consent letter", "Bank account proof", "Photographs and Aadhaar of owners or partners", "Incorporation certificate or partnership deed", "Sales and purchase registers, if already trading"]
+        "groups": [
+            {
+                "title": "India",
+                "items": [
+                    { "name": "Income tax", "text": "Returns, tax planning, TDS and TCS, notices, assessments and appeals." },
+                    { "name": "GST", "text": "Registration, returns, input credit matching, refunds and LUT, annual return and notices.", "links": [["When you need GST registration", "/guides/when-you-need-gst-registration/"]] },
+                    { "name": "Tools", "text": "", "links": [["Due date calendar", "#due-dates"], ["Tax calculator", "/tax-calculator/"]] }
+                ]
+            },
+            {
+                "title": "Overseas",
+                "items": [
+                    { "name": "USA", "text": "Individual and business tax returns, sales tax filings and tax planning." },
+                    { "name": "UAE", "text": "Corporate Tax and VAT filings, and tax advisory." },
+                    { "name": "Canada", "text": "Personal (T1) and corporate (T2) returns, and GST/HST filings." }
+                ]
+            }
+        ]
     },
     {
         "slug": "audit",
         "name": "Audit",
-        "summary": "Statutory, tax, internal and stock audits.",
         "title": "Statutory, tax and internal audit",
-        "lede": "Books made audit-ready, and the audit itself coordinated from first query to final report. Statutory and tax audit reports are signed by a practising chartered accountant, as the law requires.",
+        "lede": "Books made audit-ready, and the audit coordinated from first query to final report. Statutory and tax audit reports are signed by a practising chartered accountant, as the law requires.",
+        "panel": ["Statutory audit", "Tax audit", "Internal audit", "Stock and debtor audit", "Due diligence"],
+        "areas": ["India"],
         "cats": ["roc", "it"],
-        "guide": "company-llp-or-proprietorship",
-        "work": [
-            ["Statutory audit", "Year-end audit of companies, and of LLPs above the audit limits."],
-            ["Tax audit", "Audit of business and professional accounts under the Income-tax Act."],
-            ["Internal audit", "Checks on cash, purchases, payroll and approvals, with findings you can act on."],
-            ["Stock and debtor audit", "Physical verification and ageing, often asked for by banks."],
-            ["Due diligence", "Financial, tax and legal review before you buy, sell or invest in a business."]
-        ],
-        "ready": ["Trial balance and ledgers", "Bank statements and reconciliations", "Fixed asset register", "Stock summary at year end", "GST and TDS returns for the year", "Loan sanction letters and statements", "Previous audit report"]
+        "guide": "why-monthly-accounting-matters",
+        "groups": [
+            {
+                "title": "What we do",
+                "items": [
+                    { "name": "Statutory audit", "text": "Year-end audit of companies, and of LLPs above the audit limits." },
+                    { "name": "Tax audit", "text": "Audit of business and professional accounts under the Income-tax Act." },
+                    { "name": "Internal audit", "text": "Checks on cash, purchases, payroll and approvals, with findings you can act on." },
+                    { "name": "Stock and debtor audit", "text": "Physical verification and ageing, often asked for by banks." },
+                    { "name": "Due diligence", "text": "Financial and tax review before you buy, sell or invest in a business." }
+                ]
+            }
+        ]
     },
     {
-        "slug": "company-registration",
-        "name": "Company registration",
-        "summary": "Companies, LLPs, firms and the licences to start.",
-        "title": "Company, LLP and firm registration",
-        "lede": "Choose the structure first, then register it once. We handle incorporation and the registrations a new business usually needs in its first weeks.",
+        "slug": "corporate-compliances",
+        "name": "Corporate Compliances",
+        "title": "Company registration and ROC compliances",
+        "lede": "Set up in India, the UAE or the USA, and keep an Indian company's filings, minutes and registers up to date.",
+        "panel": ["Registration: India, UAE, USA", "Annual filings", "Board meetings and minutes", "Company changes", "Share transfers", "Closure and revival"],
+        "areas": ["India", "United Arab Emirates", "United States"],
         "cats": ["roc"],
         "guide": "company-llp-or-proprietorship",
-        "work": [
-            ["Private limited and OPC", "Name approval, digital signatures, charter documents, incorporation, PAN and TAN."],
-            ["LLP and partnership", "LLP incorporation, partnership deeds and registration of firms."],
-            ["Section 8 companies and trusts", "Formation of non-profits, and their tax registrations."],
-            ["Startup and MSME registration", "DPIIT recognition and Udyam registration."],
-            ["Trade licences", "Import export code, FSSAI, shops and establishment, and professional tax."]
-        ],
-        "ready": ["Two or three proposed names", "PAN and Aadhaar of every director or partner", "Recent bank statement or utility bill for each person", "Passport-size photographs", "Proof of the registered office", "No-objection letter from the property owner", "Planned shareholding or profit share"]
-    },
-    {
-        "slug": "roc-compliance",
-        "name": "ROC compliance",
-        "summary": "Annual filings, board papers and changes at the MCA.",
-        "title": "ROC and company law compliance",
-        "lede": "A company has filings to make even in a year when it does no business. We keep the registers, minutes and MCA forms up to date.",
-        "cats": ["roc"],
-        "guide": "company-llp-or-proprietorship",
-        "work": [
-            ["Annual filing", "AOC-4 and MGT-7 or 7A for companies, Forms 8 and 11 for LLPs."],
-            ["Meetings and minutes", "Notices, resolutions, minutes and statutory registers."],
-            ["Changes", "Directors, registered office, name, objects and share capital."],
-            ["Share issues and transfers", "Allotments, transfers, valuations and stamp duty."],
-            ["Closure and revival", "Strike-off, dormant status, and restoring a struck-off company."]
-        ],
-        "ready": ["Certificate of incorporation, MOA and AOA", "Signed financial statements", "Auditor's report", "List of shareholders and directors", "Digital signatures of the signing directors", "Minutes of meetings held in the year"]
+        "groups": [
+            {
+                "title": "Registration",
+                "items": [
+                    { "name": "India", "text": "Private limited, OPC, LLP, partnership, Section 8 company, trust, startup, MSME and trade licence." },
+                    { "name": "UAE", "text": "Mainland and free zone company setup, trade licence, and Corporate Tax and VAT registration." },
+                    { "name": "USA", "text": "LLC and corporation setup, EIN and state tax registrations." }
+                ]
+            },
+            {
+                "title": "ROC Compliances (India)",
+                "items": [
+                    { "name": "Annual filings", "text": "AOC-4 and MGT-7 or 7A for companies, Forms 8 and 11 for LLPs." },
+                    { "name": "Board meetings and minutes", "text": "Notices, resolutions, minutes and statutory registers." },
+                    { "name": "Company changes and share transfers", "text": "Directors, registered office, name, objects and share capital, with allotments and transfers." },
+                    { "name": "Closure and revival", "text": "Strike-off, dormant status, and restoring a struck-off company." }
+                ]
+            }
+        ]
     },
     {
         "slug": "accounting-payroll",
-        "name": "Accounting and payroll",
-        "summary": "Books written up monthly. Salaries, PF and ESI run on time.",
+        "name": "Accounting & Payroll",
         "title": "Accounting, bookkeeping and payroll",
-        "lede": "Books written up through the year, so that returns, loans and audits start from numbers that are already right.",
+        "lede": "Books kept up to date through the year and payroll run on time, in India, the USA, the UAE and Canada.",
+        "panel": ["Bookkeeping", "Monthly reports", "Accounts clean-up", "Payroll", "PF, ESI, professional tax", "USA, UAE and Canada"],
+        "areas": ["India", "United States", "United Arab Emirates", "Canada"],
         "cats": ["payroll", "tds"],
-        "guide": "when-you-need-gst-registration",
-        "work": [
-            ["Bookkeeping", "Sales, purchases, expenses and bank entries, in the accounting software you already use."],
-            ["Monthly reports", "Profit and loss, receivables, payables and cash position."],
-            ["Clean-up", "Old years completed, ledgers reconciled and suspense accounts cleared."],
-            ["Payroll", "Salary sheets, payslips, TDS on salary and full and final settlements."],
-            ["PF, ESI and professional tax", "Registration, monthly returns and employee queries."]
-        ],
-        "ready": ["Access to your accounting software or existing books", "Sales and purchase invoices", "Bank and card statements", "Employee list with salary structure", "PF and ESI registration numbers, if any", "Loan and asset details"]
-    },
-    {
-        "slug": "legal",
-        "name": "Contracts and disputes",
-        "summary": "Agreements, trademarks, legal notices and recovery.",
-        "title": "Contracts, trademarks and disputes",
-        "lede": "The legal half of running a business: agreements that say what was agreed, a brand that is registered, and a plan when someone doesn't pay.",
-        "cats": [],
-        "guide": "company-llp-or-proprietorship",
-        "work": [
-            ["Agreements", "Shareholder, partnership, vendor, service, employment, rent and confidentiality agreements."],
-            ["Trademarks", "Search, application, replies to objections, opposition and renewal."],
-            ["Legal notices", "Drafting and replying to notices, including cheque-bounce notices."],
-            ["Recovery", "Delayed MSME payments, arbitration and civil recovery."],
-            ["Tribunals and appeals", "Tax, GST and company law matters, prepared together with the accounts behind them."]
-        ],
-        "ready": ["Any signed agreement or purchase order", "Emails and messages about the matter", "Invoices, ledger and proof of delivery", "Notices already sent or received, with envelopes", "Logo and brand name, for trademarks", "Date of first use of the brand"]
+        "guide": "why-monthly-accounting-matters",
+        "groups": [
+            {
+                "title": "India",
+                "items": [
+                    { "name": "Bookkeeping", "text": "Sales, purchases, expenses and bank entries, in the accounting software you already use." },
+                    { "name": "Monthly reports", "text": "Profit and loss, receivables, payables and cash position." },
+                    { "name": "Accounts clean-up", "text": "Old years completed, ledgers reconciled and suspense accounts cleared." },
+                    { "name": "Payroll", "text": "Salary sheets, payslips, TDS on salary and full and final settlements." },
+                    { "name": "PF, ESI and professional tax", "text": "Registration, monthly returns and employee queries." }
+                ]
+            },
+            {
+                "title": "Overseas",
+                "items": [
+                    { "name": "USA", "text": "Bookkeeping, payroll and payroll tax filings." },
+                    { "name": "UAE", "text": "Bookkeeping and WPS payroll." },
+                    { "name": "Canada", "text": "Bookkeeping, payroll and source deductions." }
+                ]
+            }
+        ]
     },
     {
         "slug": "advisory-funding",
-        "name": "Advisory and funding",
-        "summary": "Project reports, loan papers, valuations and budgets.",
-        "title": "Business advisory and funding papers",
+        "name": "Advisory & Funding",
+        "title": "Business advisory and funding",
         "lede": "For the decisions that need numbers behind them: a loan, a new partner, a second location, or a price for the business.",
+        "panel": ["Project reports, CMA data", "Loan applications", "Budgets and cash flow", "Valuation support", "Restructuring"],
         "cats": [],
-        "guide": "company-llp-or-proprietorship",
-        "work": [
-            ["Project reports and CMA data", "Projections and working capital papers in the form banks ask for."],
-            ["Loan applications", "Term loans, working capital and government-backed MSME schemes."],
-            ["Budgets and cash flow", "A yearly plan, and a monthly look at how far you are from it."],
-            ["Valuation support", "Papers for share issues, transfers and buyouts, with a registered valuer where the law needs one."],
-            ["Restructuring", "Converting a proprietorship or firm, bringing in partners, and succession."]
-        ],
-        "ready": ["Financial statements for the last three years", "Income tax and GST returns", "Existing loan statements", "Quotations for machinery or premises", "Property papers, if offering security", "A short note on what the money is for"]
+        "guide": "why-monthly-accounting-matters",
+        "groups": [
+            {
+                "title": "What we do",
+                "items": [
+                    { "name": "Project reports and CMA data", "text": "Projections and working capital papers in the form banks ask for." },
+                    { "name": "Loan applications", "text": "Term loans, working capital and government-backed MSME schemes." },
+                    { "name": "Budgets and cash flow", "text": "A yearly plan, and a monthly look at how far you are from it." },
+                    { "name": "Valuation support", "text": "Papers for share issues, transfers and buyouts, with a registered valuer where the law needs one." },
+                    { "name": "Restructuring", "text": "Converting a proprietorship or firm, bringing in partners, and succession." }
+                ]
+            }
+        ]
     }
 ]

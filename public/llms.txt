@@ -1,22 +1,19 @@
 # M & A Consultancy
 
-> M & A Consultancy is a law firm in India that handles income tax, GST, audits, company registration, ROC filings, accounting and legal paperwork.
+> Tax and management consultancy for taxation, audit, compliance, accounting and advisory in India, the UAE, the US and Canada.
 
 ## Services
 
-- [Income tax](https://mnaconsultancy.in/services/income-tax/): Returns, TDS, planning and replies to notices.
-- [GST](https://mnaconsultancy.in/services/gst/): Registration, monthly returns, refunds and disputes.
-- [Audit](https://mnaconsultancy.in/services/audit/): Statutory, tax, internal and stock audits.
-- [Company registration](https://mnaconsultancy.in/services/company-registration/): Companies, LLPs, firms and the licences to start.
-- [ROC compliance](https://mnaconsultancy.in/services/roc-compliance/): Annual filings, board papers and changes at the MCA.
-- [Accounting and payroll](https://mnaconsultancy.in/services/accounting-payroll/): Books written up monthly. Salaries, PF and ESI run on time.
-- [Contracts and disputes](https://mnaconsultancy.in/services/legal/): Agreements, trademarks, legal notices and recovery.
-- [Advisory and funding](https://mnaconsultancy.in/services/advisory-funding/): Project reports, loan papers, valuations and budgets.
+- [Taxation](https://www.mnaconsultancy.in/services/taxation/): Income tax and GST in India, and tax filings and advice for the USA, the UAE and Canada.
+- [Audit](https://www.mnaconsultancy.in/services/audit/): Books made audit-ready, and the audit coordinated from first query to final report. Statutory and tax audit reports are signed by a practising chartered accountant, as the law requires.
+- [Corporate Compliances](https://www.mnaconsultancy.in/services/corporate-compliances/): Set up in India, the UAE or the USA, and keep an Indian company's filings, minutes and registers up to date.
+- [Accounting & Payroll](https://www.mnaconsultancy.in/services/accounting-payroll/): Books kept up to date through the year and payroll run on time, in India, the USA, the UAE and Canada.
+- [Advisory & Funding](https://www.mnaconsultancy.in/services/advisory-funding/): For the decisions that need numbers behind them: a loan, a new partner, a second location, or a price for the business.
 
 ## Tools and guides
 
-- [Due dates](https://mnaconsultancy.in/due-dates/): statutory calendar for GST, income tax, TDS, company law, PF and ESI
-- [Tax calculator](https://mnaconsultancy.in/tax-calculator/): old and new regime compared for 2026-27
-- [Old or new tax regime: how to decide](https://mnaconsultancy.in/guides/old-or-new-tax-regime/): The slabs side by side, what each regime lets you deduct, and the one question that settles it for most people.
-- [Company, LLP or proprietorship?](https://mnaconsultancy.in/guides/company-llp-or-proprietorship/): How the common business structures differ on liability, tax, yearly filings and raising money.
-- [When you need GST registration](https://mnaconsultancy.in/guides/when-you-need-gst-registration/): Turnover limits for goods and services, who must register regardless of turnover, and the papers to collect.
+- [Due dates](https://www.mnaconsultancy.in/services/taxation/#due-dates): statutory calendar for GST, income tax, TDS, company law, PF and ESI
+- [Tax calculator](https://www.mnaconsultancy.in/tax-calculator/): Indian old and new regime compared for 2026-27
+- [Choosing the Right Business Structure](https://www.mnaconsultancy.in/guides/company-llp-or-proprietorship/): Compare liability, tax, compliance and funding options before you start.
+- [Old or New Tax Regime](https://www.mnaconsultancy.in/guides/old-or-new-tax-regime/): Understand which option may suit your income and deductions in India.
+- [Why Monthly Accounting Matters](https://www.mnaconsultancy.in/guides/why-monthly-accounting-matters/): See how up-to-date books support better cash flow and business decisions.
